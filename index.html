@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FitTribe — Elevate your fitness for health and vitality." />
+  <title>FitTribe — Premium Fitness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header" data-site-header>
+    <div class="container site-header__inner">
+      <a href="#home" class="logo" aria-label="FitTribe home">
+        <svg class="logo__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6.5 6.5h4v11h-4zM13.5 6.5h4v7h-4z" fill="currentColor"/>
+          <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span>FitTribe</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#home" class="site-nav__link" data-nav-link>Home</a>
+        <a href="#program" class="site-nav__link" data-nav-link>Program</a>
+        <a href="#pricing" class="site-nav__link" data-nav-link>Pricing</a>
+      </nav>
+      <div class="site-header__actions">
+        <button type="button" class="btn btn--ghost btn--sm" data-auth-open="login">Login</button>
+        <button type="button" class="btn btn--primary btn--sm" data-auth-open="register">Register</button>
+        <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-backdrop" data-nav-backdrop></div>
+    <div data-nav-panel id="mobile-nav" class="nav-panel">
+      <nav class="nav-panel__nav" aria-label="Mobile">
+        <a href="#home" class="nav-panel__link" data-nav-link>Home</a>
+        <a href="#program" class="nav-panel__link" data-nav-link>Program</a>
+        <a href="#pricing" class="nav-panel__link" data-nav-link>Pricing</a>
+        <div class="nav-panel__auth">
+          <button type="button" class="btn btn--ghost" data-auth-open="login">Login</button>
+          <button type="button" class="btn btn--primary" data-auth-open="register">Register</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="section hero">
+      <div class="hero__bg">
+        <img src="assets/heroimage.jpg" alt="" class="hero__bg-img img-bw" width="1920" height="1080" />
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="container hero__content">
+        <h1 class="hero__title">ELEVATE YOUR FITNESS FOR HEALTH AND VITALITY.</h1>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-value">120+</span>
+            <span class="hero__stat-label">Certified Trainers</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-value">240+</span>
+            <span class="hero__stat-label">Fitness Classes</span>
+          </div>
+          <div class="hero__stat hero__stat--trainer">
+            <a href="#trainers" class="hero__trainer-pill">
+              <img src="assets/trener1.png" alt="" class="hero__trainer-avatar" width="40" height="40" />
+              <span>The Best Trainer</span>
+              <span class="hero__trainer-add" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="program" class="section programs">
+      <p class="watermark" aria-hidden="true">Program</p>
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Explore Our Program</h2>
+          <div class="programs__controls">
+            <button type="button" id="programs-prev" class="carousel-btn" aria-label="Previous program">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+            <button type="button" id="programs-next" class="carousel-btn" aria-label="Next program">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="programs__carousel">
+          <div class="programs__viewport">
+            <div class="programs__track">
+              <article class="program-card" tabindex="0">
+                <div class="program-card__icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M4 12h16M12 4v16" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/></svg>
+                </div>
+                <h3 class="program-card__title">Cardio Strength</h3>
+                <p class="program-card__text">Combine cardiovascular exercise with strength training for heart health and muscle strength.</p>
+              </article>
+              <article class="program-card is-active" tabindex="0">
+                <div class="program-card__icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.5 7.5H22l-6 4.5 2.5 7.5L12 17l-6.5 5.5 2.5-7.5-6-4.5h7.5L12 3z" stroke="currentColor" stroke-width="1.5"/></svg>
+                </div>
+                <h3 class="program-card__title">Fat Loss</h3>
+                <p class="program-card__text">Reduce body fat by burning more calories than you consume through diet and exercise.</p>
+              </article>
+              <article class="program-card" tabindex="0">
+                <div class="program-card__icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><rect x="3" y="8" width="4" height="10" rx="1" fill="currentColor"/><rect x="10" y="5" width="4" height="13" rx="1" fill="currentColor"/><rect x="17" y="3" width="4" height="15" rx="1" fill="currentColor"/></svg>
+                </div>
+                <h3 class="program-card__title">Muscle Gain</h3>
+                <p class="program-card__text">Build muscle with strength training and adequate protein to support growth and repair.</p>
+              </article>
+              <article class="program-card" tabindex="0">
+                <div class="program-card__icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2"/></svg>
+                </div>
+                <h3 class="program-card__title">Core Crusher</h3>
+                <p class="program-card__text">Intense core-focused workout for strengthening and toning abdominal and lower back muscles.</p>
+              </article>
+              <article class="program-card" tabindex="0">
+                <div class="program-card__icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M12 4c-4 4-6 8-6 12 0 2 1.5 4 6 4s6-2 6-4c0-4-2-8-6-12z" stroke="currentColor" stroke-width="1.5"/></svg>
+                </div>
+                <h3 class="program-card__title">Yoga &amp; Flexibility</h3>
+                <p class="program-card__text">Improve mobility, reduce stress, and connect mind and body through mindful movement.</p>
+              </article>
+              <article class="program-card" tabindex="0">
+                <div class="program-card__icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M4 18h16M7 14l3-8 3 5 4-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+                <h3 class="program-card__title">Powerlifting</h3>
+                <p class="program-card__text">Maximize strength with compound lifts, progressive overload, and coached form.</p>
+              </article>
+              <article class="program-card" tabindex="0">
+                <div class="program-card__icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 10.5l3 3" stroke="currentColor" stroke-width="1.5"/></svg>
+                </div>
+                <h3 class="program-card__title">Senior Fitness</h3>
+                <p class="program-card__text">Safe, effective training tailored for balance, joint health, and lasting vitality.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Experience -->
+    <section id="experience" class="section experience">
+      <div class="container">
+        <div class="experience__header">
+          <span class="badge">Our Program</span>
+          <h2 class="section-title section-title--lg experience__title">DIVE INTO OUR DYNAMIC FITNESS EXPERIENCE</h2>
+        </div>
+        <div class="experience__grid">
+          <figure class="experience__figure">
+            <div class="media-wrap experience__media">
+              <img src="assets/experience-muscle.avif" alt="Muscle training session" class="img-bw" width="400" height="560" />
+            </div>
+            <figcaption class="tag tag--blue">Muscle Gain</figcaption>
+          </figure>
+          <div class="experience__icons">
+            <div class="experience__icon-circle">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M6.5 4v16M17.5 8v12M12 2v20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <span>Training</span>
+            </div>
+            <div class="experience__icon-circle">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2s-6 6-6 11a6 6 0 1012 0c0-5-6-11-6-11z" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>Nutrition</span>
+            </div>
+          </div>
+          <figure class="experience__figure">
+            <div class="media-wrap experience__media">
+              <img src="assets/experience-core.avif" alt="Core workout" class="img-bw" width="400" height="560" />
+            </div>
+            <figcaption class="tag tag--orange">Core Crusher</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advanced Features -->
+    <section id="features" class="section features">
+      <p class="watermark" aria-hidden="true">Fitness</p>
+      <div class="container">
+        <div class="feature-row">
+          <div class="feature-row__text">
+            <h2 class="section-title">Get More With Low Cost Advanced Features</h2>
+            <p class="text-muted">Access advanced features typically found in higher-priced options. Enjoy increased benefits without the hefty price tag, maximizing your investment.</p>
+            <ul class="feature-list">
+              <li><strong>400+</strong> Free Features</li>
+              <li><strong>400+</strong> Free Videos</li>
+            </ul>
+            <a href="#pricing" class="link-arrow">Join Now
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+          <div class="feature-row__media media-wrap">
+            <img src="assets/service1.avif" alt="Fitness training" class="img-bw" width="560" height="400" />
+          </div>
+        </div>
+        <div class="feature-row feature-row--reverse">
+          <div class="feature-row__media media-wrap">
+            <img src="assets/service2.avif" alt="Smart workout metrics" class="img-bw" width="560" height="400" />
+          </div>
+          <div class="feature-row__text">
+            <h2 class="section-title">Smart Workout &amp; Health Metrics</h2>
+            <p class="text-muted">Utilizes technology and data to optimize workout routines. Offers real-time feedback during workouts to improve form and intensity.</p>
+            <a href="#pricing" class="link-arrow">Join Now
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trainers -->
+    <section id="trainers" class="section trainers">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <h2 class="section-title">GET TO KNOW OUR TEAM OF EXPERIENCED TRAINERS</h2>
+        </div>
+        <div class="trainers__carousel">
+          <div class="trainers__viewport">
+            <div class="trainers__track">
+              <article class="trainer-card">
+                <div class="media-wrap trainer-card__img">
+                  <img src="assets/trener1.png" alt="Nathan Howard" class="img-bw" width="320" height="400" />
+                </div>
+                <h3 class="trainer-card__name">Nathan Howard</h3>
+                <p class="trainer-card__role text-muted">Strength Coach</p>
+              </article>
+              <article class="trainer-card">
+                <div class="media-wrap trainer-card__img">
+                  <img src="assets/trener2.png" alt="Liana Alexander" class="img-bw" width="320" height="400" />
+                </div>
+                <h3 class="trainer-card__name">Liana Alexander</h3>
+                <p class="trainer-card__role text-muted">HIIT Specialist</p>
+              </article>
+              <article class="trainer-card">
+                <div class="media-wrap trainer-card__img">
+                  <img src="assets/trener3.png" alt="Jacob Jones" class="img-bw" width="320" height="400" />
+                </div>
+                <h3 class="trainer-card__name">Jacob Jones</h3>
+                <p class="trainer-card__role text-muted">Nutrition &amp; Wellness</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section id="benefits" class="section benefits">
+      <div class="container">
+        <h2 class="section-title section-head--center visually-center">Your Workout Plan</h2>
+        <div class="benefits__hub">
+          <svg class="benefits__lines" preserveAspectRatio="none" aria-hidden="true">
+            <line class="benefit-line benefit-line--tl" x1="400" y1="300" x2="120" y2="80" />
+            <line class="benefit-line benefit-line--tr" x1="400" y1="300" x2="680" y2="80" />
+            <line class="benefit-line benefit-line--ml" x1="400" y1="300" x2="120" y2="300" />
+            <line class="benefit-line benefit-line--mr" x1="400" y1="300" x2="680" y2="300" />
+            <line class="benefit-line benefit-line--bl" x1="400" y1="300" x2="120" y2="520" />
+            <line class="benefit-line benefit-line--br" x1="400" y1="300" x2="680" y2="520" />
+          </svg>
+          <div class="benefit-node benefit-node--tl" data-benefit-line="tl">
+            <h3>Warm Up</h3>
+            <p class="text-muted">5–10 min gentle cardio to get blood flowing.</p>
+          </div>
+          <div class="benefit-node benefit-node--tr" data-benefit-line="tr">
+            <h3>Cool Down</h3>
+            <p class="text-muted">Light activity and stretching to aid recovery.</p>
+          </div>
+          <div class="benefit-node benefit-node--ml" data-benefit-line="ml">
+            <h3>Cardio</h3>
+            <p class="text-muted">20–30 min moderate to vigorous aerobic work.</p>
+          </div>
+          <div class="benefit-node benefit-node--mr" data-benefit-line="mr">
+            <h3>Yoga</h3>
+            <p class="text-muted">Mobility and balance for mind-body connection.</p>
+          </div>
+          <div class="benefit-node benefit-node--bl" data-benefit-line="bl">
+            <h3>Strength</h3>
+            <p class="text-muted">Resistance training to build lean muscle.</p>
+          </div>
+          <div class="benefit-node benefit-node--br" data-benefit-line="br">
+            <h3>Progression</h3>
+            <p class="text-muted">Gradually increase intensity as you improve.</p>
+          </div>
+          <div class="benefits__center-wrap">
+            <div class="benefits__center media-wrap">
+              <img
+                src="assets/workout-coach.png"
+                alt="FitTribe coach"
+                class="benefits__center-img img-bw"
+                width="200"
+                height="200"
+              />
+            </div>
+            <ul class="benefits__orbit" aria-hidden="true">
+              <li class="benefits__orbit-badge benefits__orbit-badge--steps">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4 16v2a2 2 0 004 0v-2l2-6 3 1 2-5 5 8v4a2 2 0 004 0v-3" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </li>
+              <li class="benefits__orbit-badge benefits__orbit-badge--heart">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 21s-6.5-4.2-8.5-7.8C1.8 10.2 3.5 6 7.2 6c2 0 3.2 1.2 4.8 3 1.6-1.8 2.8-3 4.8-3 3.7 0 5.4 4.2 3.7 7.2C18.5 16.8 12 21 12 21z" stroke="currentColor" stroke-width="1.75"/>
+                  <path d="M4 12h4l1.5-2 2 4 2-3 2.5 5H20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </li>
+              <li class="benefits__orbit-badge benefits__orbit-badge--nutrition">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 3c-3 4-4.5 7-4.5 9.5a4.5 4.5 0 009 0C16.5 10 15 7 12 3z" stroke="currentColor" stroke-width="1.75"/>
+                  <path d="M8 20c0-2 1.8-3.5 4-3.5s4 1.5 4 3.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+                </svg>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section pricing">
+      <div class="container">
+        <span class="badge">Pricing</span>
+        <h2 class="section-title section-title--center">CHOOSE YOUR PRICING PLAN</h2>
+        <div class="pricing__grid">
+          <article class="pricing-card">
+            <h3 class="pricing-card__name">Basic</h3>
+            <p class="pricing-card__price"><span>$40</span><small>/mo</small></p>
+            <ul class="pricing-card__list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2"/></svg> Gym access</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2"/></svg> 2 classes / week</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2"/></svg> Basic app access</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--block">Join Now</button>
+          </article>
+          <article class="pricing-card pricing-card--featured">
+            <h3 class="pricing-card__name">Standard</h3>
+            <p class="pricing-card__price"><span>$80</span><small>/mo</small></p>
+            <ul class="pricing-card__list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2"/></svg> Unlimited classes</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2"/></svg> Personal coach chat</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2"/></svg> Nutrition guide</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2"/></svg> Full app features</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--block">Join Now</button>
+          </article>
+          <article class="pricing-card pricing-card--gold">
+            <h3 class="pricing-card__name">Premium</h3>
+            <p class="pricing-card__price"><span>$120</span><small>/mo</small></p>
+            <ul class="pricing-card__list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2"/></svg> 1-on-1 sessions</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2"/></svg> Priority booking</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2"/></svg> Spa &amp; recovery</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="currentColor" stroke-width="2"/></svg> VIP events</li>
+            </ul>
+            <button type="button" class="btn btn--gold btn--block">Join Now</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- App CTA -->
+    <section id="app" class="section app-cta">
+      <div class="container">
+        <div class="app-cta__box">
+          <div class="app-cta__content">
+            <h2 class="app-cta__title">DOWNLOAD THE APP TO GET MORE BENEFITS</h2>
+            <a href="#" class="btn btn--white">Get The App</a>
+          </div>
+          <div class="app-cta__media">
+            <img
+              src="assets/app-mockup.png"
+              alt="FitTribe app on mobile"
+              width="320"
+              height="640"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a href="#home" class="logo logo--footer">
+          <svg class="logo__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6.5 6.5h4v11h-4zM13.5 6.5h4v7h-4z" fill="currentColor"/>
+            <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <span>FitTribe</span>
+        </a>
+        <p class="text-muted">Premium fitness for health and vitality. Train smarter with expert coaches and a tribe that pushes you forward.</p>
+      </div>
+      <div>
+        <h4 class="site-footer__heading">ABOUT</h4>
+        <ul class="site-footer__links">
+          <li><a href="#experience">Our Program</a></li>
+          <li><a href="#trainers">Trainers</a></li>
+          <li><a href="#benefits">Workout Plan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="site-footer__heading">SUPPORT</h4>
+        <ul class="site-footer__links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="site-footer__heading">LINKS</h4>
+        <ul class="site-footer__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#program">Program</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+        <div class="site-footer__social">
+          <a href="#" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.5a3 3 0 00-2.1-2.2C19.5 4.8 12 4.8 12 4.8s-7.5 0-8.9.5A3 3 0 001 7.5 12 3 3 0 001 16.5c1.4.5 8.9.5 8.9.5s7.5 0 8.9-.5a3 3 0 002.1-2.2V12v-4.5zM10 15V9l6 3-6 3z"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 10-13.9 11.9v-8.4H7.9V12h2.2V9.8c0-2.2 1.3-3.4 3.3-3.4.9 0 1.9.2 1.9.2v2.1h-1.1c-1.1 0-1.4.7-1.4 1.4V12h2.4l-.4 2.5h-2v8.4A12 12 0 0024 12z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c2.7 0 3 0 4.1.1 1 0 1.6.2 2 .4.5.2.9.5 1.3.9.4.4.7.8.9 1.3.2.4.4 1 .4 2.1.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c0 1-.2 1.6-.4 2-.2.5-.5.9-.9 1.3-.4.4-.8.7-1.3.9-.4.2-1 .4-2 .4-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-1 0-1.6-.2-2-.4-.5-.2-.9-.5-1.3-.9-.4-.4-.7-.8-.9-1.3-.2-.4-.4-1-.4-2.1-.1-1.1-.1-1.4-.1-4.1s0-3 .1-4.1c0-1 .2-1.6.4-2 .2-.5.5-.9.9-1.3.4-.4.8-.7 1.3-.9.4-.2 1-.4 2-.4 1.1-.1 1.4-.1 4.1-.1M12 0C9.3 0 8.9 0 7.8.1 6.7.1 5.9.3 5.2.6c-.8.3-1.4.7-2 1.3-.6.6-1 1.3-1.3 2-.3.7-.5 1.5-.6 2.6C1.1 7 1.1 7.4 1.1 10s0 3 .1 4.1c.1 1.1.3 1.9.6 2.6.3.8.7 1.4 1.3 2 .6.6 1.3 1 2 1.3.7.3 1.5.5 2.6.6 1.1.1 1.5.1 4.2.1s3.1 0 4.2-.1c1.1-.1 1.9-.3 2.6-.6.8-.3 1.4-.7 2-1.3.6-.6 1-1.3 1.3-2 .3-.7.5-1.5.6-2.6.1-1.1.1-1.5.1-4.2s0-3.1-.1-4.2c-.1-1.1-.3-1.9-.6-2.6-.3-.8-.7-1.4-1.3-2-.6-.6-1.3-1-2-1.3-.7-.3-1.5-.5-2.6-.6C15.1 0 14.7 0 12 0zm0 4.9A7.1 7.1 0 1019.1 12 7.1 7.1 0 0012 4.9zm0 11.7a4.6 4.6 0 110-9.2 4.6 4.6 0 010 9.2zm7.5-12.1a1.7 1.7 0 11-1.7-1.7 1.7 1.7 0 011.7 1.7z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.2A1.8 1.8 0 118.3 6.4 1.8 1.8 0 016.5 8.2zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.7 1.2-1.7 2.4V19h-3V10h2.9v1.2h.1c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.6z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="site-footer__bottom container">
+      <p>&copy; <span id="year"></span> FitTribe. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="auth-backdrop" data-auth-backdrop aria-hidden="true"></div>
+  <aside
+    class="auth-panel"
+    data-auth-panel
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="auth-panel-title"
+    aria-hidden="true"
+  >
+    <button type="button" class="auth-panel__close" data-auth-close aria-label="Close">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <div class="auth-panel__inner">
+      <h2 id="auth-panel-title" class="auth-panel__brand">FitTribe</h2>
+      <p class="auth-panel__subtitle text-muted">Welcome back. Train with your tribe.</p>
+
+      <div class="auth-tabs" role="tablist" aria-label="Login or register">
+        <button type="button" class="auth-tabs__btn is-active" role="tab" id="tab-login" aria-selected="true" aria-controls="panel-login" data-auth-tab="login">Login</button>
+        <button type="button" class="auth-tabs__btn" role="tab" id="tab-register" aria-selected="false" aria-controls="panel-register" data-auth-tab="register">Register</button>
+      </div>
+
+      <div class="auth-panels">
+        <form id="panel-login" class="auth-form" role="tabpanel" aria-labelledby="tab-login" data-auth-form="login" novalidate>
+          <label class="auth-field">
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+          </label>
+          <label class="auth-field">
+            <span>Password</span>
+            <input type="password" name="password" autocomplete="current-password" placeholder="••••••••" required minlength="6" />
+          </label>
+          <label class="auth-checkbox">
+            <input type="checkbox" name="remember" />
+            <span>Remember me</span>
+          </label>
+          <button type="submit" class="btn btn--primary btn--block">Log in</button>
+          <p class="auth-form__switch text-muted">
+            No account?
+            <button type="button" class="auth-link" data-auth-tab-focus="register">Register</button>
+          </p>
+        </form>
+
+        <form id="panel-register" class="auth-form is-hidden" role="tabpanel" aria-labelledby="tab-register" data-auth-form="register" hidden novalidate>
+          <label class="auth-field">
+            <span>Full name</span>
+            <input type="text" name="name" autocomplete="name" placeholder="Your name" required />
+          </label>
+          <label class="auth-field">
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+          </label>
+          <label class="auth-field">
+            <span>Password</span>
+            <input type="password" name="password" autocomplete="new-password" placeholder="Min. 6 characters" required minlength="6" />
+          </label>
+          <label class="auth-checkbox">
+            <input type="checkbox" name="terms" required />
+            <span>I agree to the terms &amp; privacy policy</span>
+          </label>
+          <button type="submit" class="btn btn--primary btn--block">Create account</button>
+          <p class="auth-form__switch text-muted">
+            Already a member?
+            <button type="button" class="auth-link" data-auth-tab-focus="login">Log in</button>
+          </p>
+        </form>
+      </div>
+
+      <p class="auth-panel__message" data-auth-message hidden role="status"></p>
+    </div>
+  </aside>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>
